@@ -1,0 +1,33 @@
+{
+  "name": "eshop-backend",
+  "version": "1.0.0",
+  "description": "this is backend for eshop",
+  "homepage": "https://github.com/mahmoodhormati/eshop-backend#readme",
+  "bugs": {
+    "url": "https://github.com/mahmoodhormati/eshop-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahmoodhormati/eshop-backend.git"
+  },
+  "license": "ISC",
+  "author": "mahmoodhormati",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "startnode": "nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "debug": "^4.4.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "lodash": "^4.17.21",
+    "mysql2": "^3.15.3"
+  }
+}
